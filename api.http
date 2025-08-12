@@ -1,0 +1,48 @@
+###
+
+# Login (rota pública)
+POST http://localhost:3001/auth/login
+Content-Type: application/json
+
+{
+  "email": "john@joe.com",
+  "password": "123456"
+}
+
+### Logout
+POST http://localhost:3001/auth/logout
+
+###
+
+# Buscar usuários (rota protegida)
+GET http://localhost:3001/users
+
+
+###
+
+# Criar usuário (rota protegida)
+POST http://localhost:3001/users
+Content-Type: application/json
+
+{
+  "name": "John Doe 2",
+  "email": "john2@joe.com",
+  "password": "123456"
+}
+
+###
+
+# Atualizar usuário (rota protegida)
+PUT http://localhost:3001/users/5
+Content-Type: application/json
+
+{
+  "name": "John Doe Updated",
+  "email": "john@joe.com",
+  "password": "123456"
+}
+
+###
+
+# Deletar usuário (rota protegida)
+DELETE http://localhost:3001/users/4
